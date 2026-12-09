@@ -39,8 +39,7 @@ We are not affiliated with Context.dev, Scrapy, or any vendor. We build tools th
 
 - **GitHub**: [@MENGUEDAVIS](https://github.com/MENGUEDAVIS)
 - **Website**: [webintelligence-lab.org](https://webintelligence-lab.org) *(coming soon)*
-- **Email**: [your-email@example.com]
+- **Email**: davis@neftransit.net
 
 ---
 
-*Built with care in Douala, Cameroon 🇨🇲*
