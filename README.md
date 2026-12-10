@@ -1,5 +1,10 @@
 # Web Intelligence Lab
 
+> **Context.dev supports this work** through its ambassador program. The lab's packages call Context.dev when a page needs a rendered browser, Markdown, or structured extraction. New Context.dev accounts get **25% off for 6 months** with the code `DAVIS25OFF` or [this link](https://link.context.dev/davis-jerry).
+
+The current project list is on the organization profile: https://github.com/The-Web-Intelligence-Lab
+
+
 Independent research lab building open-source tools, integrations, and best practices for AI agents that need real-time web data.
 
 ## What we do
